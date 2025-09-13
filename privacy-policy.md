@@ -1,74 +1,143 @@
-# Privacy Policy
-**Effective date:** 2025-09-14
+# Privacy Policy for Quran Urdu English
 
-This Privacy Policy explains how **[Your App Name]** (“we”, “us”, or “our”) collects, uses, and protects information when you use our Android application.
+**Effective Date:** September 14, 2025
+
+This Privacy Policy describes how Quran Urdu English ("we," "us," or "our") collects, uses, and protects information when you use our Android application.
+
+## App Overview
+
+Quran Urdu English is an Android application that provides access to the Holy Quran with Urdu and English translations, prayer times, Qibla direction, and other Islamic features.
 
 ## Summary
-- We do **not** require user accounts and do **not** sell personal data.
-- Core features work with minimal data (e.g., location for prayer times/Qibla if you enable it).
-- You can use most features without sharing personal information.
+
+- We do **not** require user accounts and do **not** sell personal data
+- Core features work with minimal data collection
+- Location is used only for prayer times and Qibla direction (optional)
+- Most features work without sharing personal information
+- All user content is stored locally on your device
 
 ## Information We Collect
 
-### 1) Device & App Info (non-personal)
-- App version, OS version, basic diagnostics (crash logs) if enabled.
-- Purpose: app reliability and troubleshooting.
+### 1. Device & App Information (Non-Personal)
+- App version and Android OS version
+- Basic device information for app compatibility
+- Crash logs and diagnostic data (if enabled)
+- **Purpose:** App reliability, troubleshooting, and performance optimization
 
-### 2) Location (optional)
-- **Used only if you enable Prayer Times or Qibla Finder** to calculate local prayer times and direction to the Kaaba.
-- Granularity: coarse or precise, depending on your permission choice.
-- Stored: **not stored on our servers**. Used in-app or sent to third-party prayer/Qibla APIs to compute results.
+### 2. Location Data (Optional)
+- **Used only** when you enable Prayer Times or Qibla Finder features
+- Accuracy level: coarse or precise location, based on your permission choice
+- **Storage:** Not stored on our servers; used locally or sent to third-party APIs for calculations
+- **Purpose:** Calculate accurate prayer times and direction to Kaaba
 
-### 3) Usage Data (optional)
-- Button taps, screen views (if analytics is enabled).
-- Purpose: UX improvements.  
-- You can disable analytics in app settings (if provided). If analytics isn’t included, this section does not apply.
+### 3. Usage Analytics (Optional)
+- App feature usage patterns and screen interactions
+- **Purpose:** Improve user experience and app functionality
+- Can be disabled in app settings if analytics are implemented
 
-### 4) User Content (on device)
-- **Bookmarks, highlights, notes, tasbeeh counts, theme/font preferences** are saved **locally on your device** (via app storage/SQLite).  
-- We do not upload this data.
+### 4. User Content (Device Storage Only)
+- Bookmarks, highlights, and personal notes on verses
+- Prayer time preferences and notification settings
+- App theme, font size, and display preferences
+- Tasbeeh/Dhikr counter data
+- **Storage:** All data is saved locally on your device using Android's secure app storage
+- **Important:** We do not upload or sync this personal data to any servers
 
-## How We Use Data
-- Provide Quran text (Indo-Pak Nastaliq), transliteration, and English translation.
-- Show prayer times, Qibla direction, and optional Adhan notifications.
-- Improve performance, reliability, and accessibility (e.g., caching).
-- Support features like sharing verses and highlighting.
+## How We Use Your Information
+
+- Provide Quran text in Arabic with Urdu and English translations
+- Display accurate prayer times based on your location
+- Show Qibla direction for prayer orientation
+- Send optional prayer time notifications
+- Remember your app preferences and bookmarks
+- Improve app performance and fix technical issues
+- Support features like verse sharing and text highlighting
 
 ## Third-Party Services
-We use the following content/services:
 
-- **Quran Content & Audio:** Tarteel QUL (Quranic Universal Library) and/or equivalent open resources to deliver text, translations, and audio.
-- **Prayer Times & Qibla:** Aladhan (or a similar API) to compute prayer times and Qibla bearings from your location coordinates.
-- **Networking & Caching:** Standard HTTPS requests (e.g., OkHttp/Retrofit).
-- **Analytics/Crash Reporting (optional):** If included, we will list the provider here (e.g., Firebase). You can disable analytics if offered.
+We integrate with the following external services:
 
-Each third party processes data per their own policies. We transmit only the minimum required (e.g., lat/long to get times/bearing). All requests use **HTTPS**.
+### Quran Content & Audio
+- **Sources:** Tanzil.net, Quran.com API, or similar open Islamic resources
+- **Data shared:** No personal data; only API requests for Quran text and audio
 
-## Children’s Privacy
-This app is **not directed to children under 13**. We do not knowingly collect personal information from children. If you believe a child has provided personal data, contact us and we will delete it.
+### Prayer Times & Qibla Calculation
+- **Services:** Aladhan API, IslamicFinder, or similar prayer time services
+- **Data shared:** Your location coordinates (only when you enable location features)
+- **Purpose:** Calculate accurate prayer times and Qibla direction
+
+### Network & Caching
+- Standard HTTPS requests for content delivery
+- Local caching to reduce data usage and improve performance
+
+### Analytics & Crash Reporting (If Enabled)
+- **Services:** Firebase Analytics, Crashlytics (Google)
+- **Data shared:** Anonymous usage statistics and crash reports
+- **Control:** You can disable analytics in app settings
+
+All third-party services process data according to their own privacy policies. We only share the minimum data necessary for functionality. All communications use secure HTTPS encryption.
+
+## Children's Privacy (COPPA Compliance)
+
+This app is suitable for all ages but is not specifically directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us and we will promptly delete it.
 
 ## Data Security
-- All network traffic uses **TLS/HTTPS**.
-- App data (bookmarks/highlights/preferences) is stored in the app’s private storage.
-- We minimize data collection and never sell personal data.
+
+- All network communications use **TLS/HTTPS encryption**
+- User data is stored in Android's secure app-specific storage
+- We follow Android security best practices
+- No personal data is transmitted to our servers
+- We minimize data collection and never sell personal information
 
 ## Data Retention
-- On-device data persists until you clear app data or uninstall.
-- Any diagnostic/analytics data (if enabled) follows the third-party provider’s retention policy.
 
-## Your Choices
-- Deny or revoke **Location** permission at any time (Prayer/Qibla features may be limited).
-- Disable analytics (if available) in app settings.
-- Clear app data to remove local bookmarks/highlights/preferences.
+- **Local data:** Persists on your device until you clear app data or uninstall
+- **Analytics data:** Follows third-party provider retention policies (typically 26 months for Google Analytics)
+- **Location data:** Not stored; processed in real-time for calculations only
 
-## International Transfers
-APIs we call may be hosted in other countries. By using the app, you consent to processing outside your country where data protection laws may differ.
+## Your Privacy Rights & Choices
 
-## Changes to this Policy
-We may update this Policy from time to time. Updates will be posted at this URL with a new “Effective date”.
+### Location Permissions
+- Grant or deny location access at any time through Android settings
+- Revoking location access will limit Prayer Times and Qibla features
 
-## Contact Us
-If you have questions or requests (access, correction, deletion), contact:  
-**Email:** [your-contact-email@example.com]  
-**Publisher/Developer:** [Your Name or Company]  
-**Address (optional):** [City, Country]
+### Analytics Control
+- Disable usage analytics in app settings (if available)
+- Opt out of crash reporting through device settings
+
+### Data Management
+- Clear all local app data through Android Settings > Apps > Quran Urdu English > Storage
+- Uninstalling the app removes all local data permanently
+- Export bookmarks and notes (if feature is available) before clearing data
+
+## International Data Transfers
+
+Some third-party APIs we use may be hosted in countries outside your residence. By using location-based features, you consent to your location coordinates being processed by these services, which may have different data protection laws.
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time to reflect:
+- Changes in app features
+- Updates to applicable laws
+- Improvements to our privacy practices
+
+Updated policies will be posted at this URL with a new "Effective Date." We encourage you to review this policy periodically.
+
+## Contact Information
+
+If you have questions, concerns, or requests regarding this Privacy Policy or your data:
+
+**Email:** bioinformatics.bb@gmail.com  
+**Developer:** Babajan Banaganapalli  
+**Location:** India
+
+### Data Requests
+You may contact us to:
+- Request information about data we collect
+- Ask for correction of inaccurate data
+- Request deletion of your data
+- Report privacy concerns
+
+---
+
+*This Privacy Policy is effective as of September 14, 2025, and applies to all users of the Quran Urdu English Android application.*
